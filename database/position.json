@@ -139,6 +139,16 @@
         "squawkStart": "7101",
         "squawkEnd": "7177"
     },
+    "RKSS_APP": {
+        "name": "SEOUL APPROACH",
+        "frequency": "119.750",
+        "initialID": "SSA",
+        "middleFix": "-",
+        "prefix": "RKSS",
+        "position": "APP",
+        "squawkStart": "7101",
+        "squawkEnd": "7177"
+    },
     "RKSS_T_APP": {
         "name": "SEOUL APPROACH",
         "frequency": "119.750",
@@ -154,16 +164,6 @@
         "frequency": "119.750",
         "initialID": "SS2",
         "middleFix": "I",
-        "prefix": "RKSS",
-        "position": "APP",
-        "squawkStart": "7101",
-        "squawkEnd": "7177"
-    },
-    "RKSS_APP": {
-        "name": "SEOUL APPROACH",
-        "frequency": "119.750",
-        "initialID": "SSA",
-        "middleFix": "-",
         "prefix": "RKSS",
         "position": "APP",
         "squawkStart": "7101",
