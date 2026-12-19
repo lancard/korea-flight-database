@@ -14,3 +14,6 @@
 
 # Naming Rules / 네이밍룰
 - Use Visual Studio Code rules / 기본적으로 Visual Studio Code의 네이밍 컨벤션을 사용합니다. 가급적 VSC 를 사용해주세요.
+
+# 저작권 관련
+- contact me before using another purpose. / 해당 내용은 저작권의 보호를 받습니다. 사용 전에 연락 바랍니다.
