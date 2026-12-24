@@ -1040,6 +1040,150 @@
     {
         "procedureType": "SID",
         "airport": "RKTN",
+        "name": "BITUX1B",
+        "runway": [
+            "13L",
+            "13R"
+        ],
+        "fixList": [
+            "BITUX"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "OPEDA1B",
+        "runway": [
+            "13L",
+            "13R"
+        ],
+        "fixList": [
+            "OPEDA"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "IGDOK1B",
+        "runway": [
+            "13L",
+            "13R"
+        ],
+        "fixList": [
+            "IGDOK"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "MASTA1B",
+        "runway": [
+            "13L",
+            "13R"
+        ],
+        "fixList": [
+            "MASTA"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "KALOD1B",
+        "runway": [
+            "13L",
+            "13R"
+        ],
+        "fixList": [
+            "KALOD"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "LAPAL1B",
+        "runway": [
+            "13L",
+            "13R"
+        ],
+        "fixList": [
+            "LAPAL"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "BITUX1A",
+        "runway": [
+            "31L",
+            "31R"
+        ],
+        "fixList": [
+            "BITUX"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "OPEDA1A",
+        "runway": [
+            "31L",
+            "31R"
+        ],
+        "fixList": [
+            "OPEDA"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "IGDOK1A",
+        "runway": [
+            "31L",
+            "31R"
+        ],
+        "fixList": [
+            "IGDOK"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "MASTA1A",
+        "runway": [
+            "31L",
+            "31R"
+        ],
+        "fixList": [
+            "MASTA"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "KALOD1A",
+        "runway": [
+            "31L",
+            "31R"
+        ],
+        "fixList": [
+            "KALOD"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
+        "name": "LAPAL1A",
+        "runway": [
+            "31L",
+            "31R"
+        ],
+        "fixList": [
+            "LAPAL"
+        ]
+    },
+    {
+        "procedureType": "SID",
+        "airport": "RKTN",
         "name": "BITUX1D",
         "runway": [
             "13L",
@@ -1383,6 +1527,18 @@
         "fixList": [
             "LAPAL",
             "UKBAT"
+        ]
+    },
+    {
+        "procedureType": "APPROACH",
+        "airport": "RKTN",
+        "name": "RNP13L",
+        "runway": "13L",
+        "fixList": [
+            "YAWAN",
+            "TN401",
+            "ESDEM",
+            "OLVAR"
         ]
     },
     {

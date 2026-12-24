@@ -135,6 +135,15 @@
 		"airport": "RKNW"
 	},
 	{
+		"name": "ESDEM",
+		"navaidType": "FIX",
+		"extraType": "FIX",
+		"description": "경로 픽스",
+		"latitude": "N036.01.50.800",
+		"longitude": "E128.24.44.300",
+		"airport": "RKTN"
+	},
+	{
 		"name": "ESLOL",
 		"navaidType": "FIX",
 		"extraType": "FIX",
@@ -196,6 +205,15 @@
 		"latitude": "N037.12.37.420",
 		"longitude": "E127.56.09.750",
 		"airport": "RKNW"
+	},
+	{
+		"name": "OLVAR",
+		"navaidType": "FIX",
+		"extraType": "FIX",
+		"description": "경로 픽스",
+		"latitude": "N035.57.43.300",
+		"longitude": "E128.32.13.800",
+		"airport": "RKTN"
 	},
 	{
 		"name": "ORINU",
@@ -9233,6 +9251,15 @@
 		"description": "경로 픽스",
 		"latitude": "N035.42.43.800",
 		"longitude": "E128.30.07.400",
+		"airport": "RKTN"
+	},
+	{
+		"name": "TN401",
+		"navaidType": "FIX",
+		"extraType": "FIX",
+		"description": "경로 픽스",
+		"latitude": "N035.58.02.100",
+		"longitude": "E128.21.34.000",
 		"airport": "RKTN"
 	},
 	{
